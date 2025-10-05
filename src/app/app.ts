@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('app-prueba');
+  protected readonly title = signal('Lenguaj de Programación II');
 }
